@@ -1,0 +1,120 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* Judul */
+.title {
+    color: white;
+    font-weight: bold;
+}
+
+/* Card menu */
+.menu-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: white;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Gambar */
+.menu-img {
+    height: 150px;
+    object-fit: cover;
+}
+
+/* Harga */
+.price {
+    font-weight: bold;
+    color: #ff5722;
+}
+
+/* Tombol */
+.btn-custom {
+    background: linear-gradient(45deg, #ff5722, #ff9800);
+    border: none;
+    border-radius: 20px;
+    color: white;
+}
+
+.btn-custom:hover {
+    opacity: 0.9;
+}
+
+/* Keranjang button */
+.btn-cart {
+    border-radius: 20px;
+}
+/* Card keranjang */
+.cart-card {
+    border-radius: 15px;
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Total box */
+.total-box {
+    background: linear-gradient(45deg, #ff5722, #ff9800);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Tombol */
+.btn-delete {
+    background: red;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-delete:hover {
+    opacity: 0.8;
+}
+/* Card checkout */
+.checkout-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Input */
+.form-control {
+    border-radius: 10px;
+}
+
+/* Ringkasan */
+.summary-box {
+    background: linear-gradient(45deg, #ff5722, #ff9800);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Tombol */
+.btn-checkout {
+    background: linear-gradient(45deg, #28a745, #4caf50);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 18px;
+}
+
+.btn-checkout:hover {
+    opacity: 0.9;
+}
